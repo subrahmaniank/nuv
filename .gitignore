@@ -1,0 +1,29 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Build artifacts
+dist/
+build/
+*.egg-info/
+*.egg
+
+# Lock file (committed separately when needed)
+requirements.lock
+
+# nv project config
+.nv/
+
+# PyInstaller
+*.spec
+
+# OS
+.DS_Store
+Thumbs.db
